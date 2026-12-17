@@ -47,4 +47,4 @@ GitHub 在 issues 和 PRs 之间共享一个 number space，因此裸 `#42` 可�
 - **Blocking**: 见 “约定” 一节中的 **Blocking**。
 - **Frontier query**: 列出 map 的 open children（`gh issue list --state open`，限定在 map 的 sub-issues / task list），丢弃任何带有 open blocker 的（见 **Count open blockers**，或 `Blocked by` 行中的 open issue）或带有 assignee 的；按 map 顺序第一个胜出。
 - **Claim**: `gh issue edit <n> --add-assignee @me`，session 的第一次写入。
-- **Resolve**: `gh issue comment <n> --body "<answer>"`，然后 `gh issue close <n>`，再向 map 的 Decisions-so-far 追加 context pointer（gist + link）。
+- **Resolve**: `gh issue comment <n> --body "<answer>"`，然后 `gh issue close <n>`，再在 map 的 `## Decisions so far` heading 下添加 context pointer（gist + link）。
